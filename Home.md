@@ -1,7 +1,7 @@
 Welcome to the QUIZ_APP wiki!
 > User story: Admin login page(login url: /admin)
--> Assumption: As an admin
--> Stories: 
+- Assumption: As an admin
+- Stories: 
 - I can enter user name and mail id in the respective text fields
 - When I click login, I will be redirected to admin page
 - If the mail id is not valid, I will be asked to provide valid mail id and then I can login.
