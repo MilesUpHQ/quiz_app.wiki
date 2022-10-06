@@ -1,5 +1,5 @@
 User story: Admin login page(login url: /admin)
- Assumption: As an admin
+ > Assumption: As an admin
  Stories: 
 - I can enter user name and mail id in the respective text fields
 - When I click login, I will be redirected to admin page
@@ -7,7 +7,7 @@ User story: Admin login page(login url: /admin)
   
 
 User story: Admin page
- Assumption: As an admin
+ > Assumption: As an admin
  Stories:
 - I can see the list of available quizzes               
 - I can create new quiz by clicking add new
