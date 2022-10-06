@@ -1,6 +1,5 @@
 User story: Admin login page(login url: /admin)
- > Assumption: As an admin
- Stories: 
+ > Assumption: As an admin 
 - I can enter user name and mail id in the respective text fields
 - When I click login, I will be redirected to admin page
 - If the mail id is not valid, I will be asked to provide valid mail id and then I can login.
@@ -8,7 +7,6 @@ User story: Admin login page(login url: /admin)
 
 User story: Admin page
  > Assumption: As an admin
- Stories:
 - I can see the list of available quizzes               
 - I can create new quiz by clicking add new
 - I will be able to see new quiz form and add questions, answers
@@ -19,44 +17,39 @@ User story: Admin page
 
 
 User story: Welcome page
-All user 
+> Assumption: All user 
 - I will be asked to sign in or login
 
 
 User story: User sign in page 
-Assumption: As a guest user 
-Stories:
+> Assumption: As a guest user 
 - I can sign in using name, mail id
 - If the mail id is not valid, I will be asked to provide valid mail id
 - After sign in, I will be redirected to the starting page of quiz 
 
 
 User story: User log in page 
-Assumption: As a registered user
-Stories:
+> Assumption: As a registered user
 - I can login using name, mail id
 - If the mail id is not valid, I will be asked to provide valid mail id that I already used for sign in 
 - After login, I will be redirected to the quiz lists page
 
 
 User story: Quiz lists page
-Assumption: As a registered user
-Stories:
+> Assumption: As a registered user
 - I will be able to see the available quizzes
 - On clicking a particular quiz, I will be redirected to starting page
 
 
 User story: Starting page
-Assumption: As a registered user
-Stories:
+> Assumption: As a registered user
 - I will be provided with "start quiz" button and "logout" button. 
 - On clicking "start", I will be redirected to the quiz page 
 - On clicking "logout", I will be redirected to welcome page
 
 
 User story: Quiz page
-Assumption: As a registered user
-Stories:
+> Assumption: As a registered user
 -I can see list of questions with options
 -I can see the number of question in which I am now
 -I will be provided with a "submit" button.
@@ -64,8 +57,7 @@ Stories:
 
 
 User story: Score page
- Assumption: As a registered user
- Stories:
+ > Assumption: As a registered user
 - I can be able to see score of my last quiz.
 - I will be provided with "leaderboard", "log out" and "start new quiz" button. 
 - On clicking "logout", I will be redirected to welcome page
