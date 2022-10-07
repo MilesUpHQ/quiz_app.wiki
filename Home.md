@@ -20,10 +20,18 @@ User story: Admin page
 - "logout" button will be available in the bottom right corner 
 - When I click "logout", I will be redirected to login page
 
+User story: User log in page
+> Assumption: As a guest user
+Stories:
+- I will not be able to login as I'm not a registered user.
+- "Sign in" link will be below login text fields
+- When I click sign in, I will be redirected to the user sign in page
 
-User story: Welcome page
-> Assumption: All user 
-- I will be asked to sign in or login
+> Assumption: As a registered user
+Stories:
+- I can login using name and mail id
+- If the mail id is not valid, I will be asked to provide valid mail id that I already used for sign in 
+- After login, I will be redirected to the quiz lists page
 
 
 User story: User sign in page 
@@ -32,18 +40,6 @@ Stories:
 - I can sign in using name and mail id
 - If the mail id is not valid, error message will be displayed to provide valid mail id
 - After clicking "sign in" button, I will be redirected to the starting page of quiz 
-
-
-User story: User log in page
-Assumption: As a guest user
-Stories:
-- I will not be able to login as I'm not a registered user.
--  
-> Assumption: As a registered user
-Stories:
-- I can login using name and mail id
-- If the mail id is not valid, I will be asked to provide valid mail id that I already used for sign in 
-- After login, I will be redirected to the quiz lists page
 
 
 User story: Quiz lists page
@@ -58,7 +54,7 @@ User story: Starting page
 Stories:
 - I will be provided with "start quiz" button and "logout" button. 
 - On clicking "start" button, I will be redirected to the quiz page 
-- On clicking "logout" button, I will be redirected to welcome page
+- On clicking "logout" button, I will be redirected to user log in page
 
 
 User story: Quiz page
@@ -75,7 +71,7 @@ User story: Score page
 Stories:
 - I can be able to see score of my last quiz.
 - I will be provided with "leaderboard", "log out" and "start new quiz" button. 
-- On clicking "logout", I will be redirected to welcome page
+- On clicking "logout", I will be redirected to user log in page
 - On clicking "start new quiz", I will be redirected to the starting page of quiz
 - On clicking "leaderboard", I can see the first five highest scores. 
 
