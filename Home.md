@@ -12,9 +12,11 @@ User story: Admin page
 - I can see the list of available quizzes               
 - I can create new quiz by clicking add new button
 - I will be able to see new quiz form and add questions, answers
-- When I click one of the available quizzes, I can also edit and delete quizzes by clicking edit or delete
+- When I click one of the available quizzes, I can edit and delete the questions and answers by clicking edit or delete
 - On clicking "edit" button, form with already available details will be displayed, which I can edit and click "update" button
 - After clicking update, edited details will be updated and I will be redirected to the page with list of available quizzes
+- The "delete" button will be in the right side for each question.
+- On clicking it, the particular question will be deleted.
 - "logout" button will be available in the bottom right corner 
 - When I click "logout", I will be redirected to login page
 
@@ -32,7 +34,11 @@ Stories:
 - After clicking "sign in" button, I will be redirected to the starting page of quiz 
 
 
-User story: User log in page 
+User story: User log in page
+Assumption: As a guest user
+Stories:
+- I will not be able to login as I'm not a registered user.
+-  
 > Assumption: As a registered user
 Stories:
 - I can login using name and mail id
